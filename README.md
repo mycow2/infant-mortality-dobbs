@@ -18,3 +18,6 @@ Contains result of analysis and figures (in Excel)
 
 Data Folder: 
 Contains raw and cleaned data.
+
+**WIP FOR FINAL PROJECT EXTENSION**
+Border Final: Contains scaffold for extension on border counties

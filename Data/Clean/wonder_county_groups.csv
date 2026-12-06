@@ -1,0 +1,1703 @@
+state,group,geoid,county
+Alabama,lost_access,01003,Baldwin County
+Alabama,lost_access,01005,Barbour County
+Alabama,lost_access,01007,Bibb County
+Alabama,lost_access,01009,Blount County
+Alabama,lost_access,01011,Bullock County
+Alabama,lost_access,01013,Butler County
+Alabama,lost_access,01015,Calhoun County
+Alabama,lost_access,01017,Chambers County
+Alabama,lost_access,01019,Cherokee County
+Alabama,lost_access,01021,Chilton County
+Alabama,lost_access,01023,Choctaw County
+Alabama,lost_access,01025,Clarke County
+Alabama,lost_access,01027,Clay County
+Alabama,lost_access,01029,Cleburne County
+Alabama,lost_access,01031,Coffee County
+Alabama,lost_access,01033,Colbert County
+Alabama,lost_access,01035,Conecuh County
+Alabama,lost_access,01037,Coosa County
+Alabama,lost_access,01039,Covington County
+Alabama,lost_access,01041,Crenshaw County
+Alabama,lost_access,01043,Cullman County
+Alabama,lost_access,01045,Dale County
+Alabama,lost_access,01047,Dallas County
+Alabama,lost_access,01049,DeKalb County
+Alabama,lost_access,01051,Elmore County
+Alabama,lost_access,01053,Escambia County
+Alabama,lost_access,01055,Etowah County
+Alabama,lost_access,01057,Fayette County
+Alabama,lost_access,01059,Franklin County
+Alabama,lost_access,01061,Geneva County
+Alabama,lost_access,01063,Greene County
+Alabama,lost_access,01065,Hale County
+Alabama,lost_access,01067,Henry County
+Alabama,lost_access,01069,Houston County
+Alabama,lost_access,01071,Jackson County
+Alabama,lost_access,01073,Jefferson County
+Alabama,lost_access,01075,Lamar County
+Alabama,lost_access,01077,Lauderdale County
+Alabama,lost_access,01079,Lawrence County
+Alabama,lost_access,01081,Lee County
+Alabama,lost_access,01083,Limestone County
+Alabama,lost_access,01085,Lowndes County
+Alabama,lost_access,01087,Macon County
+Alabama,lost_access,01089,Madison County
+Alabama,lost_access,01091,Marengo County
+Alabama,lost_access,01093,Marion County
+Alabama,lost_access,01095,Marshall County
+Alabama,lost_access,01097,Mobile County
+Alabama,lost_access,01099,Monroe County
+Alabama,lost_access,01101,Montgomery County
+Alabama,lost_access,01103,Morgan County
+Alabama,lost_access,01105,Perry County
+Alabama,lost_access,01107,Pickens County
+Alabama,lost_access,01109,Pike County
+Alabama,lost_access,01111,Randolph County
+Alabama,lost_access,01113,Russell County
+Alabama,lost_access,01117,Shelby County
+Alabama,lost_access,01115,St. Clair County
+Alabama,lost_access,01119,Sumter County
+Alabama,lost_access,01121,Talladega County
+Alabama,lost_access,01123,Tallapoosa County
+Alabama,lost_access,01125,Tuscaloosa County
+Alabama,lost_access,01127,Walker County
+Alabama,lost_access,01129,Washington County
+Alabama,lost_access,01131,Wilcox County
+Alabama,lost_access,01133,Winston County
+Alabama,never_near_open,01001,Autauga County
+Arkansas,always_near_open,05007,Benton County
+Arkansas,always_near_open,05015,Carroll County
+Arkansas,always_near_open,05021,Clay County
+Arkansas,always_near_open,05055,Greene County
+Arkansas,always_near_open,05143,Washington County
+Arkansas,lost_access,05001,Arkansas County
+Arkansas,lost_access,05003,Ashley County
+Arkansas,lost_access,05011,Bradley County
+Arkansas,lost_access,05013,Calhoun County
+Arkansas,lost_access,05017,Chicot County
+Arkansas,lost_access,05019,Clark County
+Arkansas,lost_access,05025,Cleveland County
+Arkansas,lost_access,05027,Columbia County
+Arkansas,lost_access,05031,Craighead County
+Arkansas,lost_access,05035,Crittenden County
+Arkansas,lost_access,05037,Cross County
+Arkansas,lost_access,05039,Dallas County
+Arkansas,lost_access,05041,Desha County
+Arkansas,lost_access,05043,Drew County
+Arkansas,lost_access,05053,Grant County
+Arkansas,lost_access,05057,Hempstead County
+Arkansas,lost_access,05061,Howard County
+Arkansas,lost_access,05067,Jackson County
+Arkansas,lost_access,05069,Jefferson County
+Arkansas,lost_access,05073,Lafayette County
+Arkansas,lost_access,05075,Lawrence County
+Arkansas,lost_access,05077,Lee County
+Arkansas,lost_access,05079,Lincoln County
+Arkansas,lost_access,05081,Little River County
+Arkansas,lost_access,05085,Lonoke County
+Arkansas,lost_access,05091,Miller County
+Arkansas,lost_access,05093,Mississippi County
+Arkansas,lost_access,05095,Monroe County
+Arkansas,lost_access,05099,Nevada County
+Arkansas,lost_access,05103,Ouachita County
+Arkansas,lost_access,05107,Phillips County
+Arkansas,lost_access,05109,Pike County
+Arkansas,lost_access,05111,Poinsett County
+Arkansas,lost_access,05117,Prairie County
+Arkansas,lost_access,05121,Randolph County
+Arkansas,lost_access,05133,Sevier County
+Arkansas,lost_access,05123,St. Francis County
+Arkansas,lost_access,05139,Union County
+Arkansas,lost_access,05145,White County
+Arkansas,lost_access,05147,Woodruff County
+Arkansas,never_near_open,05005,Baxter County
+Arkansas,never_near_open,05009,Boone County
+Arkansas,never_near_open,05023,Cleburne County
+Arkansas,never_near_open,05029,Conway County
+Arkansas,never_near_open,05033,Crawford County
+Arkansas,never_near_open,05045,Faulkner County
+Arkansas,never_near_open,05047,Franklin County
+Arkansas,never_near_open,05049,Fulton County
+Arkansas,never_near_open,05051,Garland County
+Arkansas,never_near_open,05059,Hot Spring County
+Arkansas,never_near_open,05063,Independence County
+Arkansas,never_near_open,05065,Izard County
+Arkansas,never_near_open,05071,Johnson County
+Arkansas,never_near_open,05083,Logan County
+Arkansas,never_near_open,05087,Madison County
+Arkansas,never_near_open,05089,Marion County
+Arkansas,never_near_open,05097,Montgomery County
+Arkansas,never_near_open,05101,Newton County
+Arkansas,never_near_open,05105,Perry County
+Arkansas,never_near_open,05113,Polk County
+Arkansas,never_near_open,05115,Pope County
+Arkansas,never_near_open,05119,Pulaski County
+Arkansas,never_near_open,05125,Saline County
+Arkansas,never_near_open,05127,Scott County
+Arkansas,never_near_open,05129,Searcy County
+Arkansas,never_near_open,05131,Sebastian County
+Arkansas,never_near_open,05135,Sharp County
+Arkansas,never_near_open,05137,Stone County
+Arkansas,never_near_open,05141,Van Buren County
+Arkansas,never_near_open,05149,Yell County
+Florida,never_near_open,12001,Alachua County
+Florida,never_near_open,12003,Baker County
+Florida,never_near_open,12005,Bay County
+Florida,never_near_open,12007,Bradford County
+Florida,never_near_open,12009,Brevard County
+Florida,never_near_open,12011,Broward County
+Florida,never_near_open,12013,Calhoun County
+Florida,never_near_open,12015,Charlotte County
+Florida,never_near_open,12017,Citrus County
+Florida,never_near_open,12019,Clay County
+Florida,never_near_open,12021,Collier County
+Florida,never_near_open,12023,Columbia County
+Florida,never_near_open,12027,DeSoto County
+Florida,never_near_open,12029,Dixie County
+Florida,never_near_open,12031,Duval County
+Florida,never_near_open,12033,Escambia County
+Florida,never_near_open,12035,Flagler County
+Florida,never_near_open,12037,Franklin County
+Florida,never_near_open,12039,Gadsden County
+Florida,never_near_open,12041,Gilchrist County
+Florida,never_near_open,12043,Glades County
+Florida,never_near_open,12045,Gulf County
+Florida,never_near_open,12047,Hamilton County
+Florida,never_near_open,12049,Hardee County
+Florida,never_near_open,12051,Hendry County
+Florida,never_near_open,12053,Hernando County
+Florida,never_near_open,12055,Highlands County
+Florida,never_near_open,12057,Hillsborough County
+Florida,never_near_open,12059,Holmes County
+Florida,never_near_open,12061,Indian River County
+Florida,never_near_open,12063,Jackson County
+Florida,never_near_open,12065,Jefferson County
+Florida,never_near_open,12067,Lafayette County
+Florida,never_near_open,12069,Lake County
+Florida,never_near_open,12071,Lee County
+Florida,never_near_open,12073,Leon County
+Florida,never_near_open,12075,Levy County
+Florida,never_near_open,12077,Liberty County
+Florida,never_near_open,12079,Madison County
+Florida,never_near_open,12081,Manatee County
+Florida,never_near_open,12083,Marion County
+Florida,never_near_open,12085,Martin County
+Florida,never_near_open,12086,Miami-Dade County
+Florida,never_near_open,12087,Monroe County
+Florida,never_near_open,12089,Nassau County
+Florida,never_near_open,12091,Okaloosa County
+Florida,never_near_open,12093,Okeechobee County
+Florida,never_near_open,12095,Orange County
+Florida,never_near_open,12097,Osceola County
+Florida,never_near_open,12099,Palm Beach County
+Florida,never_near_open,12101,Pasco County
+Florida,never_near_open,12103,Pinellas County
+Florida,never_near_open,12105,Polk County
+Florida,never_near_open,12107,Putnam County
+Florida,never_near_open,12113,Santa Rosa County
+Florida,never_near_open,12115,Sarasota County
+Florida,never_near_open,12117,Seminole County
+Florida,never_near_open,12109,St. Johns County
+Florida,never_near_open,12111,St. Lucie County
+Florida,never_near_open,12119,Sumter County
+Florida,never_near_open,12121,Suwannee County
+Florida,never_near_open,12123,Taylor County
+Florida,never_near_open,12125,Union County
+Florida,never_near_open,12127,Volusia County
+Florida,never_near_open,12129,Wakulla County
+Florida,never_near_open,12131,Walton County
+Florida,never_near_open,12133,Washington County
+Georgia,always_near_open,13011,Banks County
+Georgia,always_near_open,13013,Barrow County
+Georgia,always_near_open,13015,Bartow County
+Georgia,always_near_open,13047,Catoosa County
+Georgia,always_near_open,13055,Chattooga County
+Georgia,always_near_open,13057,Cherokee County
+Georgia,always_near_open,13059,Clarke County
+Georgia,always_near_open,13067,Cobb County
+Georgia,always_near_open,13083,Dade County
+Georgia,always_near_open,13085,Dawson County
+Georgia,always_near_open,13089,DeKalb County
+Georgia,always_near_open,13105,Elbert County
+Georgia,always_near_open,13111,Fannin County
+Georgia,always_near_open,13115,Floyd County
+Georgia,always_near_open,13117,Forsyth County
+Georgia,always_near_open,13119,Franklin County
+Georgia,always_near_open,13121,Fulton County
+Georgia,always_near_open,13123,Gilmer County
+Georgia,always_near_open,13129,Gordon County
+Georgia,always_near_open,13135,Gwinnett County
+Georgia,always_near_open,13137,Habersham County
+Georgia,always_near_open,13139,Hall County
+Georgia,always_near_open,13147,Hart County
+Georgia,always_near_open,13157,Jackson County
+Georgia,always_near_open,13187,Lumpkin County
+Georgia,always_near_open,13195,Madison County
+Georgia,always_near_open,13213,Murray County
+Georgia,always_near_open,13219,Oconee County
+Georgia,always_near_open,13221,Oglethorpe County
+Georgia,always_near_open,13223,Paulding County
+Georgia,always_near_open,13227,Pickens County
+Georgia,always_near_open,13241,Rabun County
+Georgia,always_near_open,13247,Rockdale County
+Georgia,always_near_open,13257,Stephens County
+Georgia,always_near_open,13281,Towns County
+Georgia,always_near_open,13291,Union County
+Georgia,always_near_open,13295,Walker County
+Georgia,always_near_open,13297,Walton County
+Georgia,always_near_open,13311,White County
+Georgia,always_near_open,13313,Whitfield County
+Georgia,always_near_open,13317,Wilkes County
+Georgia,lost_access,13001,Appling County
+Georgia,lost_access,13003,Atkinson County
+Georgia,lost_access,13005,Bacon County
+Georgia,lost_access,13007,Baker County
+Georgia,lost_access,13009,Baldwin County
+Georgia,lost_access,13017,Ben Hill County
+Georgia,lost_access,13019,Berrien County
+Georgia,lost_access,13025,Brantley County
+Georgia,lost_access,13027,Brooks County
+Georgia,lost_access,13029,Bryan County
+Georgia,lost_access,13031,Bulloch County
+Georgia,lost_access,13033,Burke County
+Georgia,lost_access,13037,Calhoun County
+Georgia,lost_access,13039,Camden County
+Georgia,lost_access,13043,Candler County
+Georgia,lost_access,13049,Charlton County
+Georgia,lost_access,13051,Chatham County
+Georgia,lost_access,13061,Clay County
+Georgia,lost_access,13065,Clinch County
+Georgia,lost_access,13069,Coffee County
+Georgia,lost_access,13071,Colquitt County
+Georgia,lost_access,13073,Columbia County
+Georgia,lost_access,13075,Cook County
+Georgia,lost_access,13087,Decatur County
+Georgia,lost_access,13095,Dougherty County
+Georgia,lost_access,13097,Douglas County
+Georgia,lost_access,13099,Early County
+Georgia,lost_access,13101,Echols County
+Georgia,lost_access,13103,Effingham County
+Georgia,lost_access,13107,Emanuel County
+Georgia,lost_access,13109,Evans County
+Georgia,lost_access,13125,Glascock County
+Georgia,lost_access,13127,Glynn County
+Georgia,lost_access,13131,Grady County
+Georgia,lost_access,13133,Greene County
+Georgia,lost_access,13141,Hancock County
+Georgia,lost_access,13143,Haralson County
+Georgia,lost_access,13155,Irwin County
+Georgia,lost_access,13159,Jasper County
+Georgia,lost_access,13161,Jeff Davis County
+Georgia,lost_access,13163,Jefferson County
+Georgia,lost_access,13165,Jenkins County
+Georgia,lost_access,13167,Johnson County
+Georgia,lost_access,13169,Jones County
+Georgia,lost_access,13173,Lanier County
+Georgia,lost_access,13175,Laurens County
+Georgia,lost_access,13177,Lee County
+Georgia,lost_access,13179,Liberty County
+Georgia,lost_access,13181,Lincoln County
+Georgia,lost_access,13183,Long County
+Georgia,lost_access,13185,Lowndes County
+Georgia,lost_access,13189,McDuffie County
+Georgia,lost_access,13191,McIntosh County
+Georgia,lost_access,13201,Miller County
+Georgia,lost_access,13205,Mitchell County
+Georgia,lost_access,13209,Montgomery County
+Georgia,lost_access,13211,Morgan County
+Georgia,lost_access,13217,Newton County
+Georgia,lost_access,13229,Pierce County
+Georgia,lost_access,13233,Polk County
+Georgia,lost_access,13237,Putnam County
+Georgia,lost_access,13239,Quitman County
+Georgia,lost_access,13243,Randolph County
+Georgia,lost_access,13245,Richmond County
+Georgia,lost_access,13251,Screven County
+Georgia,lost_access,13253,Seminole County
+Georgia,lost_access,13259,Stewart County
+Georgia,lost_access,13265,Taliaferro County
+Georgia,lost_access,13267,Tattnall County
+Georgia,lost_access,13271,Telfair County
+Georgia,lost_access,13273,Terrell County
+Georgia,lost_access,13275,Thomas County
+Georgia,lost_access,13277,Tift County
+Georgia,lost_access,13279,Toombs County
+Georgia,lost_access,13283,Treutlen County
+Georgia,lost_access,13287,Turner County
+Georgia,lost_access,13299,Ware County
+Georgia,lost_access,13301,Warren County
+Georgia,lost_access,13303,Washington County
+Georgia,lost_access,13305,Wayne County
+Georgia,lost_access,13307,Webster County
+Georgia,lost_access,13319,Wilkinson County
+Georgia,lost_access,13321,Worth County
+Georgia,never_near_open,13021,Bibb County
+Georgia,never_near_open,13023,Bleckley County
+Georgia,never_near_open,13035,Butts County
+Georgia,never_near_open,13045,Carroll County
+Georgia,never_near_open,13053,Chattahoochee County
+Georgia,never_near_open,13063,Clayton County
+Georgia,never_near_open,13077,Coweta County
+Georgia,never_near_open,13079,Crawford County
+Georgia,never_near_open,13081,Crisp County
+Georgia,never_near_open,13091,Dodge County
+Georgia,never_near_open,13093,Dooly County
+Georgia,never_near_open,13113,Fayette County
+Georgia,never_near_open,13145,Harris County
+Georgia,never_near_open,13149,Heard County
+Georgia,never_near_open,13151,Henry County
+Georgia,never_near_open,13153,Houston County
+Georgia,never_near_open,13171,Lamar County
+Georgia,never_near_open,13193,Macon County
+Georgia,never_near_open,13197,Marion County
+Georgia,never_near_open,13199,Meriwether County
+Georgia,never_near_open,13207,Monroe County
+Georgia,never_near_open,13215,Muscogee County
+Georgia,never_near_open,13225,Peach County
+Georgia,never_near_open,13231,Pike County
+Georgia,never_near_open,13235,Pulaski County
+Georgia,never_near_open,13249,Schley County
+Georgia,never_near_open,13255,Spalding County
+Georgia,never_near_open,13261,Sumter County
+Georgia,never_near_open,13263,Talbot County
+Georgia,never_near_open,13269,Taylor County
+Georgia,never_near_open,13285,Troup County
+Georgia,never_near_open,13289,Twiggs County
+Georgia,never_near_open,13293,Upson County
+Georgia,never_near_open,13309,Wheeler County
+Georgia,never_near_open,13315,Wilcox County
+Idaho,always_near_open,16001,Ada County
+Idaho,always_near_open,16003,Adams County
+Idaho,always_near_open,16005,Bannock County
+Idaho,always_near_open,16007,Bear Lake County
+Idaho,always_near_open,16009,Benewah County
+Idaho,always_near_open,16017,Bonner County
+Idaho,always_near_open,16019,Bonneville County
+Idaho,always_near_open,16021,Boundary County
+Idaho,always_near_open,16027,Canyon County
+Idaho,always_near_open,16029,Caribou County
+Idaho,always_near_open,16031,Cassia County
+Idaho,always_near_open,16033,Clark County
+Idaho,always_near_open,16035,Clearwater County
+Idaho,always_near_open,16037,Custer County
+Idaho,always_near_open,16041,Franklin County
+Idaho,always_near_open,16043,Fremont County
+Idaho,always_near_open,16045,Gem County
+Idaho,always_near_open,16049,Idaho County
+Idaho,always_near_open,16051,Jefferson County
+Idaho,always_near_open,16053,Jerome County
+Idaho,always_near_open,16055,Kootenai County
+Idaho,always_near_open,16057,Latah County
+Idaho,always_near_open,16059,Lemhi County
+Idaho,always_near_open,16061,Lewis County
+Idaho,always_near_open,16065,Madison County
+Idaho,always_near_open,16067,Minidoka County
+Idaho,always_near_open,16069,Nez Perce County
+Idaho,always_near_open,16071,Oneida County
+Idaho,always_near_open,16073,Owyhee County
+Idaho,always_near_open,16075,Payette County
+Idaho,always_near_open,16077,Power County
+Idaho,always_near_open,16079,Shoshone County
+Idaho,always_near_open,16081,Teton County
+Idaho,always_near_open,16083,Twin Falls County
+Idaho,always_near_open,16085,Valley County
+Idaho,always_near_open,16087,Washington County
+Idaho,never_near_open,16011,Bingham County
+Idaho,never_near_open,16013,Blaine County
+Idaho,never_near_open,16015,Boise County
+Idaho,never_near_open,16023,Butte County
+Idaho,never_near_open,16025,Camas County
+Idaho,never_near_open,16039,Elmore County
+Idaho,never_near_open,16047,Gooding County
+Idaho,never_near_open,16063,Lincoln County
+Indiana,always_near_open,18001,Adams County
+Indiana,always_near_open,18003,Allen County
+Indiana,always_near_open,18005,Bartholomew County
+Indiana,always_near_open,18007,Benton County
+Indiana,always_near_open,18009,Blackford County
+Indiana,always_near_open,18011,Boone County
+Indiana,always_near_open,18013,Brown County
+Indiana,always_near_open,18015,Carroll County
+Indiana,always_near_open,18017,Cass County
+Indiana,always_near_open,18019,Clark County
+Indiana,always_near_open,18021,Clay County
+Indiana,always_near_open,18023,Clinton County
+Indiana,always_near_open,18025,Crawford County
+Indiana,always_near_open,18027,Daviess County
+Indiana,always_near_open,18033,DeKalb County
+Indiana,always_near_open,18029,Dearborn County
+Indiana,always_near_open,18031,Decatur County
+Indiana,always_near_open,18035,Delaware County
+Indiana,always_near_open,18037,Dubois County
+Indiana,always_near_open,18039,Elkhart County
+Indiana,always_near_open,18041,Fayette County
+Indiana,always_near_open,18043,Floyd County
+Indiana,always_near_open,18045,Fountain County
+Indiana,always_near_open,18047,Franklin County
+Indiana,always_near_open,18049,Fulton County
+Indiana,always_near_open,18051,Gibson County
+Indiana,always_near_open,18053,Grant County
+Indiana,always_near_open,18055,Greene County
+Indiana,always_near_open,18057,Hamilton County
+Indiana,always_near_open,18059,Hancock County
+Indiana,always_near_open,18061,Harrison County
+Indiana,always_near_open,18063,Hendricks County
+Indiana,always_near_open,18065,Henry County
+Indiana,always_near_open,18067,Howard County
+Indiana,always_near_open,18069,Huntington County
+Indiana,always_near_open,18071,Jackson County
+Indiana,always_near_open,18073,Jasper County
+Indiana,always_near_open,18075,Jay County
+Indiana,always_near_open,18077,Jefferson County
+Indiana,always_near_open,18079,Jennings County
+Indiana,always_near_open,18081,Johnson County
+Indiana,always_near_open,18083,Knox County
+Indiana,always_near_open,18085,Kosciusko County
+Indiana,always_near_open,18087,LaGrange County
+Indiana,always_near_open,18091,LaPorte County
+Indiana,always_near_open,18089,Lake County
+Indiana,always_near_open,18093,Lawrence County
+Indiana,always_near_open,18095,Madison County
+Indiana,always_near_open,18097,Marion County
+Indiana,always_near_open,18099,Marshall County
+Indiana,always_near_open,18101,Martin County
+Indiana,always_near_open,18103,Miami County
+Indiana,always_near_open,18105,Monroe County
+Indiana,always_near_open,18107,Montgomery County
+Indiana,always_near_open,18109,Morgan County
+Indiana,always_near_open,18111,Newton County
+Indiana,always_near_open,18113,Noble County
+Indiana,always_near_open,18115,Ohio County
+Indiana,always_near_open,18117,Orange County
+Indiana,always_near_open,18119,Owen County
+Indiana,always_near_open,18121,Parke County
+Indiana,always_near_open,18123,Perry County
+Indiana,always_near_open,18125,Pike County
+Indiana,always_near_open,18127,Porter County
+Indiana,always_near_open,18129,Posey County
+Indiana,always_near_open,18131,Pulaski County
+Indiana,always_near_open,18133,Putnam County
+Indiana,always_near_open,18135,Randolph County
+Indiana,always_near_open,18137,Ripley County
+Indiana,always_near_open,18139,Rush County
+Indiana,always_near_open,18143,Scott County
+Indiana,always_near_open,18145,Shelby County
+Indiana,always_near_open,18147,Spencer County
+Indiana,always_near_open,18141,St. Joseph County
+Indiana,always_near_open,18149,Starke County
+Indiana,always_near_open,18151,Steuben County
+Indiana,always_near_open,18153,Sullivan County
+Indiana,always_near_open,18155,Switzerland County
+Indiana,always_near_open,18157,Tippecanoe County
+Indiana,always_near_open,18159,Tipton County
+Indiana,always_near_open,18161,Union County
+Indiana,always_near_open,18163,Vanderburgh County
+Indiana,always_near_open,18165,Vermillion County
+Indiana,always_near_open,18167,Vigo County
+Indiana,always_near_open,18169,Wabash County
+Indiana,always_near_open,18171,Warren County
+Indiana,always_near_open,18173,Warrick County
+Indiana,always_near_open,18175,Washington County
+Indiana,always_near_open,18177,Wayne County
+Indiana,always_near_open,18179,Wells County
+Indiana,always_near_open,18181,White County
+Indiana,always_near_open,18183,Whitley County
+Iowa,always_near_open,19001,Adair County
+Iowa,always_near_open,19003,Adams County
+Iowa,always_near_open,19005,Allamakee County
+Iowa,always_near_open,19007,Appanoose County
+Iowa,always_near_open,19009,Audubon County
+Iowa,always_near_open,19011,Benton County
+Iowa,always_near_open,19013,Black Hawk County
+Iowa,always_near_open,19017,Bremer County
+Iowa,always_near_open,19019,Buchanan County
+Iowa,always_near_open,19021,Buena Vista County
+Iowa,always_near_open,19023,Butler County
+Iowa,always_near_open,19025,Calhoun County
+Iowa,always_near_open,19027,Carroll County
+Iowa,always_near_open,19029,Cass County
+Iowa,always_near_open,19031,Cedar County
+Iowa,always_near_open,19033,Cerro Gordo County
+Iowa,always_near_open,19035,Cherokee County
+Iowa,always_near_open,19037,Chickasaw County
+Iowa,always_near_open,19041,Clay County
+Iowa,always_near_open,19043,Clayton County
+Iowa,always_near_open,19045,Clinton County
+Iowa,always_near_open,19047,Crawford County
+Iowa,always_near_open,19051,Davis County
+Iowa,always_near_open,19053,Decatur County
+Iowa,always_near_open,19055,Delaware County
+Iowa,always_near_open,19057,Des Moines County
+Iowa,always_near_open,19059,Dickinson County
+Iowa,always_near_open,19061,Dubuque County
+Iowa,always_near_open,19063,Emmet County
+Iowa,always_near_open,19065,Fayette County
+Iowa,always_near_open,19067,Floyd County
+Iowa,always_near_open,19069,Franklin County
+Iowa,always_near_open,19071,Fremont County
+Iowa,always_near_open,19075,Grundy County
+Iowa,always_near_open,19077,Guthrie County
+Iowa,always_near_open,19079,Hamilton County
+Iowa,always_near_open,19081,Hancock County
+Iowa,always_near_open,19083,Hardin County
+Iowa,always_near_open,19085,Harrison County
+Iowa,always_near_open,19087,Henry County
+Iowa,always_near_open,19089,Howard County
+Iowa,always_near_open,19091,Humboldt County
+Iowa,always_near_open,19093,Ida County
+Iowa,always_near_open,19095,Iowa County
+Iowa,always_near_open,19097,Jackson County
+Iowa,always_near_open,19101,Jefferson County
+Iowa,always_near_open,19103,Johnson County
+Iowa,always_near_open,19105,Jones County
+Iowa,always_near_open,19107,Keokuk County
+Iowa,always_near_open,19109,Kossuth County
+Iowa,always_near_open,19111,Lee County
+Iowa,always_near_open,19113,Linn County
+Iowa,always_near_open,19115,Louisa County
+Iowa,always_near_open,19119,Lyon County
+Iowa,always_near_open,19123,Mahaska County
+Iowa,always_near_open,19129,Mills County
+Iowa,always_near_open,19131,Mitchell County
+Iowa,always_near_open,19133,Monona County
+Iowa,always_near_open,19135,Monroe County
+Iowa,always_near_open,19137,Montgomery County
+Iowa,always_near_open,19139,Muscatine County
+Iowa,always_near_open,19141,O'Brien County
+Iowa,always_near_open,19143,Osceola County
+Iowa,always_near_open,19145,Page County
+Iowa,always_near_open,19147,Palo Alto County
+Iowa,always_near_open,19149,Plymouth County
+Iowa,always_near_open,19151,Pocahontas County
+Iowa,always_near_open,19155,Pottawattamie County
+Iowa,always_near_open,19157,Poweshiek County
+Iowa,always_near_open,19159,Ringgold County
+Iowa,always_near_open,19161,Sac County
+Iowa,always_near_open,19163,Scott County
+Iowa,always_near_open,19165,Shelby County
+Iowa,always_near_open,19167,Sioux County
+Iowa,always_near_open,19173,Taylor County
+Iowa,always_near_open,19175,Union County
+Iowa,always_near_open,19177,Van Buren County
+Iowa,always_near_open,19179,Wapello County
+Iowa,always_near_open,19183,Washington County
+Iowa,always_near_open,19187,Webster County
+Iowa,always_near_open,19189,Winnebago County
+Iowa,always_near_open,19191,Winneshiek County
+Iowa,always_near_open,19193,Woodbury County
+Iowa,always_near_open,19195,Worth County
+Iowa,always_near_open,19197,Wright County
+Iowa,never_near_open,19015,Boone County
+Iowa,never_near_open,19039,Clarke County
+Iowa,never_near_open,19049,Dallas County
+Iowa,never_near_open,19073,Greene County
+Iowa,never_near_open,19099,Jasper County
+Iowa,never_near_open,19117,Lucas County
+Iowa,never_near_open,19121,Madison County
+Iowa,never_near_open,19125,Marion County
+Iowa,never_near_open,19127,Marshall County
+Iowa,never_near_open,19153,Polk County
+Iowa,never_near_open,19169,Story County
+Iowa,never_near_open,19171,Tama County
+Iowa,never_near_open,19181,Warren County
+Iowa,never_near_open,19185,Wayne County
+Kentucky,always_near_open,21005,Anderson County
+Kentucky,always_near_open,21007,Ballard County
+Kentucky,always_near_open,21011,Bath County
+Kentucky,always_near_open,21013,Bell County
+Kentucky,always_near_open,21015,Boone County
+Kentucky,always_near_open,21017,Bourbon County
+Kentucky,always_near_open,21019,Boyd County
+Kentucky,always_near_open,21023,Bracken County
+Kentucky,always_near_open,21025,Breathitt County
+Kentucky,always_near_open,21027,Breckinridge County
+Kentucky,always_near_open,21031,Butler County
+Kentucky,always_near_open,21033,Caldwell County
+Kentucky,always_near_open,21035,Calloway County
+Kentucky,always_near_open,21037,Campbell County
+Kentucky,always_near_open,21039,Carlisle County
+Kentucky,always_near_open,21041,Carroll County
+Kentucky,always_near_open,21043,Carter County
+Kentucky,always_near_open,21047,Christian County
+Kentucky,always_near_open,21049,Clark County
+Kentucky,always_near_open,21051,Clay County
+Kentucky,always_near_open,21055,Crittenden County
+Kentucky,always_near_open,21059,Daviess County
+Kentucky,always_near_open,21063,Elliott County
+Kentucky,always_near_open,21065,Estill County
+Kentucky,always_near_open,21067,Fayette County
+Kentucky,always_near_open,21069,Fleming County
+Kentucky,always_near_open,21071,Floyd County
+Kentucky,always_near_open,21073,Franklin County
+Kentucky,always_near_open,21075,Fulton County
+Kentucky,always_near_open,21077,Gallatin County
+Kentucky,always_near_open,21079,Garrard County
+Kentucky,always_near_open,21081,Grant County
+Kentucky,always_near_open,21083,Graves County
+Kentucky,always_near_open,21089,Greenup County
+Kentucky,always_near_open,21091,Hancock County
+Kentucky,always_near_open,21095,Harlan County
+Kentucky,always_near_open,21097,Harrison County
+Kentucky,always_near_open,21101,Henderson County
+Kentucky,always_near_open,21103,Henry County
+Kentucky,always_near_open,21105,Hickman County
+Kentucky,always_near_open,21107,Hopkins County
+Kentucky,always_near_open,21109,Jackson County
+Kentucky,always_near_open,21111,Jefferson County
+Kentucky,always_near_open,21113,Jessamine County
+Kentucky,always_near_open,21115,Johnson County
+Kentucky,always_near_open,21117,Kenton County
+Kentucky,always_near_open,21119,Knott County
+Kentucky,always_near_open,21121,Knox County
+Kentucky,always_near_open,21125,Laurel County
+Kentucky,always_near_open,21127,Lawrence County
+Kentucky,always_near_open,21129,Lee County
+Kentucky,always_near_open,21131,Leslie County
+Kentucky,always_near_open,21133,Letcher County
+Kentucky,always_near_open,21135,Lewis County
+Kentucky,always_near_open,21137,Lincoln County
+Kentucky,always_near_open,21139,Livingston County
+Kentucky,always_near_open,21141,Logan County
+Kentucky,always_near_open,21143,Lyon County
+Kentucky,always_near_open,21151,Madison County
+Kentucky,always_near_open,21153,Magoffin County
+Kentucky,always_near_open,21157,Marshall County
+Kentucky,always_near_open,21159,Martin County
+Kentucky,always_near_open,21161,Mason County
+Kentucky,always_near_open,21145,McCracken County
+Kentucky,always_near_open,21147,McCreary County
+Kentucky,always_near_open,21149,McLean County
+Kentucky,always_near_open,21163,Meade County
+Kentucky,always_near_open,21165,Menifee County
+Kentucky,always_near_open,21167,Mercer County
+Kentucky,always_near_open,21173,Montgomery County
+Kentucky,always_near_open,21175,Morgan County
+Kentucky,always_near_open,21177,Muhlenberg County
+Kentucky,always_near_open,21181,Nicholas County
+Kentucky,always_near_open,21183,Ohio County
+Kentucky,always_near_open,21185,Oldham County
+Kentucky,always_near_open,21187,Owen County
+Kentucky,always_near_open,21189,Owsley County
+Kentucky,always_near_open,21191,Pendleton County
+Kentucky,always_near_open,21193,Perry County
+Kentucky,always_near_open,21195,Pike County
+Kentucky,always_near_open,21197,Powell County
+Kentucky,always_near_open,21199,Pulaski County
+Kentucky,always_near_open,21201,Robertson County
+Kentucky,always_near_open,21203,Rockcastle County
+Kentucky,always_near_open,21205,Rowan County
+Kentucky,always_near_open,21209,Scott County
+Kentucky,always_near_open,21211,Shelby County
+Kentucky,always_near_open,21215,Spencer County
+Kentucky,always_near_open,21219,Todd County
+Kentucky,always_near_open,21221,Trigg County
+Kentucky,always_near_open,21223,Trimble County
+Kentucky,always_near_open,21225,Union County
+Kentucky,always_near_open,21231,Wayne County
+Kentucky,always_near_open,21233,Webster County
+Kentucky,always_near_open,21235,Whitley County
+Kentucky,always_near_open,21237,Wolfe County
+Kentucky,always_near_open,21239,Woodford County
+Kentucky,lost_access,21001,Adair County
+Kentucky,lost_access,21003,Allen County
+Kentucky,lost_access,21009,Barren County
+Kentucky,lost_access,21021,Boyle County
+Kentucky,lost_access,21029,Bullitt County
+Kentucky,lost_access,21045,Casey County
+Kentucky,lost_access,21061,Edmonson County
+Kentucky,lost_access,21085,Grayson County
+Kentucky,lost_access,21087,Green County
+Kentucky,lost_access,21093,Hardin County
+Kentucky,lost_access,21099,Hart County
+Kentucky,lost_access,21123,Larue County
+Kentucky,lost_access,21155,Marion County
+Kentucky,lost_access,21169,Metcalfe County
+Kentucky,lost_access,21179,Nelson County
+Kentucky,lost_access,21213,Simpson County
+Kentucky,lost_access,21217,Taylor County
+Kentucky,lost_access,21227,Warren County
+Kentucky,lost_access,21229,Washington County
+Kentucky,never_near_open,21053,Clinton County
+Kentucky,never_near_open,21057,Cumberland County
+Kentucky,never_near_open,21171,Monroe County
+Kentucky,never_near_open,21207,Russell County
+Louisiana,never_near_open,22001,Acadia Parish
+Louisiana,never_near_open,22003,Allen Parish
+Louisiana,never_near_open,22005,Ascension Parish
+Louisiana,never_near_open,22007,Assumption Parish
+Louisiana,never_near_open,22009,Avoyelles Parish
+Louisiana,never_near_open,22011,Beauregard Parish
+Louisiana,never_near_open,22013,Bienville Parish
+Louisiana,never_near_open,22015,Bossier Parish
+Louisiana,never_near_open,22017,Caddo Parish
+Louisiana,never_near_open,22019,Calcasieu Parish
+Louisiana,never_near_open,22021,Caldwell Parish
+Louisiana,never_near_open,22023,Cameron Parish
+Louisiana,never_near_open,22025,Catahoula Parish
+Louisiana,never_near_open,22027,Claiborne Parish
+Louisiana,never_near_open,22029,Concordia Parish
+Louisiana,never_near_open,22031,De Soto Parish
+Louisiana,never_near_open,22033,East Baton Rouge Parish
+Louisiana,never_near_open,22035,East Carroll Parish
+Louisiana,never_near_open,22037,East Feliciana Parish
+Louisiana,never_near_open,22039,Evangeline Parish
+Louisiana,never_near_open,22041,Franklin Parish
+Louisiana,never_near_open,22043,Grant Parish
+Louisiana,never_near_open,22045,Iberia Parish
+Louisiana,never_near_open,22047,Iberville Parish
+Louisiana,never_near_open,22049,Jackson Parish
+Louisiana,never_near_open,22053,Jefferson Davis Parish
+Louisiana,never_near_open,22051,Jefferson Parish
+Louisiana,never_near_open,22059,LaSalle Parish
+Louisiana,never_near_open,22055,Lafayette Parish
+Louisiana,never_near_open,22057,Lafourche Parish
+Louisiana,never_near_open,22061,Lincoln Parish
+Louisiana,never_near_open,22063,Livingston Parish
+Louisiana,never_near_open,22065,Madison Parish
+Louisiana,never_near_open,22067,Morehouse Parish
+Louisiana,never_near_open,22069,Natchitoches Parish
+Louisiana,never_near_open,22071,Orleans Parish
+Louisiana,never_near_open,22073,Ouachita Parish
+Louisiana,never_near_open,22075,Plaquemines Parish
+Louisiana,never_near_open,22077,Pointe Coupee Parish
+Louisiana,never_near_open,22079,Rapides Parish
+Louisiana,never_near_open,22081,Red River Parish
+Louisiana,never_near_open,22083,Richland Parish
+Louisiana,never_near_open,22085,Sabine Parish
+Louisiana,never_near_open,22087,St. Bernard Parish
+Louisiana,never_near_open,22089,St. Charles Parish
+Louisiana,never_near_open,22091,St. Helena Parish
+Louisiana,never_near_open,22093,St. James Parish
+Louisiana,never_near_open,22095,St. John the Baptist Parish
+Louisiana,never_near_open,22097,St. Landry Parish
+Louisiana,never_near_open,22099,St. Martin Parish
+Louisiana,never_near_open,22101,St. Mary Parish
+Louisiana,never_near_open,22103,St. Tammany Parish
+Louisiana,never_near_open,22105,Tangipahoa Parish
+Louisiana,never_near_open,22107,Tensas Parish
+Louisiana,never_near_open,22109,Terrebonne Parish
+Louisiana,never_near_open,22111,Union Parish
+Louisiana,never_near_open,22113,Vermilion Parish
+Louisiana,never_near_open,22115,Vernon Parish
+Louisiana,never_near_open,22117,Washington Parish
+Louisiana,never_near_open,22119,Webster Parish
+Louisiana,never_near_open,22121,West Baton Rouge Parish
+Louisiana,never_near_open,22123,West Carroll Parish
+Louisiana,never_near_open,22125,West Feliciana Parish
+Louisiana,never_near_open,22127,Winn Parish
+Mississippi,lost_access,28001,Adams County
+Mississippi,lost_access,28003,Alcorn County
+Mississippi,lost_access,28005,Amite County
+Mississippi,lost_access,28007,Attala County
+Mississippi,lost_access,28009,Benton County
+Mississippi,lost_access,28011,Bolivar County
+Mississippi,lost_access,28013,Calhoun County
+Mississippi,lost_access,28015,Carroll County
+Mississippi,lost_access,28017,Chickasaw County
+Mississippi,lost_access,28021,Claiborne County
+Mississippi,lost_access,28027,Coahoma County
+Mississippi,lost_access,28029,Copiah County
+Mississippi,lost_access,28031,Covington County
+Mississippi,lost_access,28033,DeSoto County
+Mississippi,lost_access,28035,Forrest County
+Mississippi,lost_access,28037,Franklin County
+Mississippi,lost_access,28039,George County
+Mississippi,lost_access,28041,Greene County
+Mississippi,lost_access,28043,Grenada County
+Mississippi,lost_access,28045,Hancock County
+Mississippi,lost_access,28047,Harrison County
+Mississippi,lost_access,28049,Hinds County
+Mississippi,lost_access,28051,Holmes County
+Mississippi,lost_access,28053,Humphreys County
+Mississippi,lost_access,28055,Issaquena County
+Mississippi,lost_access,28057,Itawamba County
+Mississippi,lost_access,28059,Jackson County
+Mississippi,lost_access,28061,Jasper County
+Mississippi,lost_access,28063,Jefferson County
+Mississippi,lost_access,28065,Jefferson Davis County
+Mississippi,lost_access,28067,Jones County
+Mississippi,lost_access,28071,Lafayette County
+Mississippi,lost_access,28073,Lamar County
+Mississippi,lost_access,28077,Lawrence County
+Mississippi,lost_access,28079,Leake County
+Mississippi,lost_access,28081,Lee County
+Mississippi,lost_access,28083,Leflore County
+Mississippi,lost_access,28085,Lincoln County
+Mississippi,lost_access,28089,Madison County
+Mississippi,lost_access,28091,Marion County
+Mississippi,lost_access,28093,Marshall County
+Mississippi,lost_access,28095,Monroe County
+Mississippi,lost_access,28107,Panola County
+Mississippi,lost_access,28109,Pearl River County
+Mississippi,lost_access,28111,Perry County
+Mississippi,lost_access,28113,Pike County
+Mississippi,lost_access,28115,Pontotoc County
+Mississippi,lost_access,28117,Prentiss County
+Mississippi,lost_access,28119,Quitman County
+Mississippi,lost_access,28121,Rankin County
+Mississippi,lost_access,28123,Scott County
+Mississippi,lost_access,28125,Sharkey County
+Mississippi,lost_access,28127,Simpson County
+Mississippi,lost_access,28129,Smith County
+Mississippi,lost_access,28131,Stone County
+Mississippi,lost_access,28133,Sunflower County
+Mississippi,lost_access,28135,Tallahatchie County
+Mississippi,lost_access,28137,Tate County
+Mississippi,lost_access,28139,Tippah County
+Mississippi,lost_access,28141,Tishomingo County
+Mississippi,lost_access,28143,Tunica County
+Mississippi,lost_access,28145,Union County
+Mississippi,lost_access,28147,Walthall County
+Mississippi,lost_access,28149,Warren County
+Mississippi,lost_access,28151,Washington County
+Mississippi,lost_access,28153,Wayne County
+Mississippi,lost_access,28157,Wilkinson County
+Mississippi,lost_access,28161,Yalobusha County
+Mississippi,lost_access,28163,Yazoo County
+Mississippi,never_near_open,28019,Choctaw County
+Mississippi,never_near_open,28023,Clarke County
+Mississippi,never_near_open,28025,Clay County
+Mississippi,never_near_open,28069,Kemper County
+Mississippi,never_near_open,28075,Lauderdale County
+Mississippi,never_near_open,28087,Lowndes County
+Mississippi,never_near_open,28097,Montgomery County
+Mississippi,never_near_open,28099,Neshoba County
+Mississippi,never_near_open,28101,Newton County
+Mississippi,never_near_open,28103,Noxubee County
+Mississippi,never_near_open,28105,Oktibbeha County
+Mississippi,never_near_open,28155,Webster County
+Mississippi,never_near_open,28159,Winston County
+Missouri,always_near_open,29001,Adair County
+Missouri,always_near_open,29003,Andrew County
+Missouri,always_near_open,29005,Atchison County
+Missouri,always_near_open,29007,Audrain County
+Missouri,always_near_open,29009,Barry County
+Missouri,always_near_open,29011,Barton County
+Missouri,always_near_open,29013,Bates County
+Missouri,always_near_open,29015,Benton County
+Missouri,always_near_open,29017,Bollinger County
+Missouri,always_near_open,29019,Boone County
+Missouri,always_near_open,29021,Buchanan County
+Missouri,always_near_open,29023,Butler County
+Missouri,always_near_open,29025,Caldwell County
+Missouri,always_near_open,29027,Callaway County
+Missouri,always_near_open,29031,Cape Girardeau County
+Missouri,always_near_open,29033,Carroll County
+Missouri,always_near_open,29035,Carter County
+Missouri,always_near_open,29037,Cass County
+Missouri,always_near_open,29039,Cedar County
+Missouri,always_near_open,29041,Chariton County
+Missouri,always_near_open,29043,Christian County
+Missouri,always_near_open,29045,Clark County
+Missouri,always_near_open,29047,Clay County
+Missouri,always_near_open,29049,Clinton County
+Missouri,always_near_open,29051,Cole County
+Missouri,always_near_open,29055,Crawford County
+Missouri,always_near_open,29057,Dade County
+Missouri,always_near_open,29059,Dallas County
+Missouri,always_near_open,29061,Daviess County
+Missouri,always_near_open,29063,DeKalb County
+Missouri,always_near_open,29065,Dent County
+Missouri,always_near_open,29069,Dunklin County
+Missouri,always_near_open,29071,Franklin County
+Missouri,always_near_open,29073,Gasconade County
+Missouri,always_near_open,29075,Gentry County
+Missouri,always_near_open,29077,Greene County
+Missouri,always_near_open,29079,Grundy County
+Missouri,always_near_open,29081,Harrison County
+Missouri,always_near_open,29083,Henry County
+Missouri,always_near_open,29085,Hickory County
+Missouri,always_near_open,29087,Holt County
+Missouri,always_near_open,29089,Howard County
+Missouri,always_near_open,29093,Iron County
+Missouri,always_near_open,29095,Jackson County
+Missouri,always_near_open,29097,Jasper County
+Missouri,always_near_open,29099,Jefferson County
+Missouri,always_near_open,29101,Johnson County
+Missouri,always_near_open,29103,Knox County
+Missouri,always_near_open,29107,Lafayette County
+Missouri,always_near_open,29109,Lawrence County
+Missouri,always_near_open,29111,Lewis County
+Missouri,always_near_open,29113,Lincoln County
+Missouri,always_near_open,29117,Livingston County
+Missouri,always_near_open,29121,Macon County
+Missouri,always_near_open,29123,Madison County
+Missouri,always_near_open,29125,Maries County
+Missouri,always_near_open,29127,Marion County
+Missouri,always_near_open,29119,McDonald County
+Missouri,always_near_open,29129,Mercer County
+Missouri,always_near_open,29133,Mississippi County
+Missouri,always_near_open,29137,Monroe County
+Missouri,always_near_open,29139,Montgomery County
+Missouri,always_near_open,29143,New Madrid County
+Missouri,always_near_open,29145,Newton County
+Missouri,always_near_open,29147,Nodaway County
+Missouri,always_near_open,29151,Osage County
+Missouri,always_near_open,29155,Pemiscot County
+Missouri,always_near_open,29157,Perry County
+Missouri,always_near_open,29159,Pettis County
+Missouri,always_near_open,29161,Phelps County
+Missouri,always_near_open,29163,Pike County
+Missouri,always_near_open,29165,Platte County
+Missouri,always_near_open,29167,Polk County
+Missouri,always_near_open,29171,Putnam County
+Missouri,always_near_open,29173,Ralls County
+Missouri,always_near_open,29175,Randolph County
+Missouri,always_near_open,29177,Ray County
+Missouri,always_near_open,29179,Reynolds County
+Missouri,always_near_open,29181,Ripley County
+Missouri,always_near_open,29195,Saline County
+Missouri,always_near_open,29197,Schuyler County
+Missouri,always_near_open,29199,Scotland County
+Missouri,always_near_open,29201,Scott County
+Missouri,always_near_open,29205,Shelby County
+Missouri,always_near_open,29183,St. Charles County
+Missouri,always_near_open,29185,St. Clair County
+Missouri,always_near_open,29187,St. Francois County
+Missouri,always_near_open,29189,St. Louis County
+Missouri,always_near_open,29510,St. Louis city
+Missouri,always_near_open,29186,Ste. Genevieve County
+Missouri,always_near_open,29207,Stoddard County
+Missouri,always_near_open,29209,Stone County
+Missouri,always_near_open,29217,Vernon County
+Missouri,always_near_open,29219,Warren County
+Missouri,always_near_open,29221,Washington County
+Missouri,always_near_open,29223,Wayne County
+Missouri,always_near_open,29227,Worth County
+Missouri,lost_access,29115,Linn County
+Missouri,lost_access,29211,Sullivan County
+Missouri,never_near_open,29029,Camden County
+Missouri,never_near_open,29053,Cooper County
+Missouri,never_near_open,29067,Douglas County
+Missouri,never_near_open,29091,Howell County
+Missouri,never_near_open,29105,Laclede County
+Missouri,never_near_open,29131,Miller County
+Missouri,never_near_open,29135,Moniteau County
+Missouri,never_near_open,29141,Morgan County
+Missouri,never_near_open,29149,Oregon County
+Missouri,never_near_open,29153,Ozark County
+Missouri,never_near_open,29169,Pulaski County
+Missouri,never_near_open,29203,Shannon County
+Missouri,never_near_open,29213,Taney County
+Missouri,never_near_open,29215,Texas County
+Missouri,never_near_open,29225,Webster County
+Missouri,never_near_open,29229,Wright County
+North Dakota,always_near_open,38001,Adams County
+North Dakota,always_near_open,38003,Barnes County
+North Dakota,always_near_open,38007,Billings County
+North Dakota,always_near_open,38011,Bowman County
+North Dakota,always_near_open,38013,Burke County
+North Dakota,always_near_open,38017,Cass County
+North Dakota,always_near_open,38019,Cavalier County
+North Dakota,always_near_open,38021,Dickey County
+North Dakota,always_near_open,38023,Divide County
+North Dakota,always_near_open,38025,Dunn County
+North Dakota,always_near_open,38033,Golden Valley County
+North Dakota,always_near_open,38035,Grand Forks County
+North Dakota,always_near_open,38039,Griggs County
+North Dakota,always_near_open,38041,Hettinger County
+North Dakota,always_near_open,38045,LaMoure County
+North Dakota,always_near_open,38053,McKenzie County
+North Dakota,always_near_open,38063,Nelson County
+North Dakota,always_near_open,38067,Pembina County
+North Dakota,always_near_open,38071,Ramsey County
+North Dakota,always_near_open,38073,Ransom County
+North Dakota,always_near_open,38077,Richland County
+North Dakota,always_near_open,38081,Sargent County
+North Dakota,always_near_open,38087,Slope County
+North Dakota,always_near_open,38089,Stark County
+North Dakota,always_near_open,38091,Steele County
+North Dakota,always_near_open,38097,Traill County
+North Dakota,always_near_open,38099,Walsh County
+North Dakota,always_near_open,38105,Williams County
+North Dakota,never_near_open,38005,Benson County
+North Dakota,never_near_open,38009,Bottineau County
+North Dakota,never_near_open,38015,Burleigh County
+North Dakota,never_near_open,38027,Eddy County
+North Dakota,never_near_open,38029,Emmons County
+North Dakota,never_near_open,38031,Foster County
+North Dakota,never_near_open,38037,Grant County
+North Dakota,never_near_open,38043,Kidder County
+North Dakota,never_near_open,38047,Logan County
+North Dakota,never_near_open,38049,McHenry County
+North Dakota,never_near_open,38051,McIntosh County
+North Dakota,never_near_open,38055,McLean County
+North Dakota,never_near_open,38057,Mercer County
+North Dakota,never_near_open,38059,Morton County
+North Dakota,never_near_open,38061,Mountrail County
+North Dakota,never_near_open,38065,Oliver County
+North Dakota,never_near_open,38069,Pierce County
+North Dakota,never_near_open,38075,Renville County
+North Dakota,never_near_open,38079,Rolette County
+North Dakota,never_near_open,38083,Sheridan County
+North Dakota,never_near_open,38085,Sioux County
+North Dakota,never_near_open,38093,Stutsman County
+North Dakota,never_near_open,38095,Towner County
+North Dakota,never_near_open,38101,Ward County
+North Dakota,never_near_open,38103,Wells County
+Oklahoma,always_near_open,40001,Adair County
+Oklahoma,always_near_open,40003,Alfalfa County
+Oklahoma,always_near_open,40007,Beaver County
+Oklahoma,always_near_open,40011,Blaine County
+Oklahoma,always_near_open,40021,Cherokee County
+Oklahoma,always_near_open,40025,Cimarron County
+Oklahoma,always_near_open,40035,Craig County
+Oklahoma,always_near_open,40037,Creek County
+Oklahoma,always_near_open,40041,Delaware County
+Oklahoma,always_near_open,40043,Dewey County
+Oklahoma,always_near_open,40045,Ellis County
+Oklahoma,always_near_open,40047,Garfield County
+Oklahoma,always_near_open,40053,Grant County
+Oklahoma,always_near_open,40059,Harper County
+Oklahoma,always_near_open,40071,Kay County
+Oklahoma,always_near_open,40073,Kingfisher County
+Oklahoma,always_near_open,40083,Logan County
+Oklahoma,always_near_open,40093,Major County
+Oklahoma,always_near_open,40097,Mayes County
+Oklahoma,always_near_open,40103,Noble County
+Oklahoma,always_near_open,40105,Nowata County
+Oklahoma,always_near_open,40113,Osage County
+Oklahoma,always_near_open,40115,Ottawa County
+Oklahoma,always_near_open,40117,Pawnee County
+Oklahoma,always_near_open,40119,Payne County
+Oklahoma,always_near_open,40131,Rogers County
+Oklahoma,always_near_open,40139,Texas County
+Oklahoma,always_near_open,40143,Tulsa County
+Oklahoma,always_near_open,40145,Wagoner County
+Oklahoma,always_near_open,40147,Washington County
+Oklahoma,always_near_open,40151,Woods County
+Oklahoma,always_near_open,40153,Woodward County
+Oklahoma,lost_access,40023,Choctaw County
+Oklahoma,lost_access,40061,Haskell County
+Oklahoma,lost_access,40077,Latimer County
+Oklahoma,lost_access,40079,Le Flore County
+Oklahoma,lost_access,40089,McCurtain County
+Oklahoma,lost_access,40091,McIntosh County
+Oklahoma,lost_access,40101,Muskogee County
+Oklahoma,lost_access,40111,Okmulgee County
+Oklahoma,lost_access,40121,Pittsburg County
+Oklahoma,lost_access,40127,Pushmataha County
+Oklahoma,lost_access,40135,Sequoyah County
+Oklahoma,never_near_open,40005,Atoka County
+Oklahoma,never_near_open,40009,Beckham County
+Oklahoma,never_near_open,40013,Bryan County
+Oklahoma,never_near_open,40015,Caddo County
+Oklahoma,never_near_open,40017,Canadian County
+Oklahoma,never_near_open,40019,Carter County
+Oklahoma,never_near_open,40027,Cleveland County
+Oklahoma,never_near_open,40029,Coal County
+Oklahoma,never_near_open,40031,Comanche County
+Oklahoma,never_near_open,40033,Cotton County
+Oklahoma,never_near_open,40039,Custer County
+Oklahoma,never_near_open,40049,Garvin County
+Oklahoma,never_near_open,40051,Grady County
+Oklahoma,never_near_open,40055,Greer County
+Oklahoma,never_near_open,40057,Harmon County
+Oklahoma,never_near_open,40063,Hughes County
+Oklahoma,never_near_open,40065,Jackson County
+Oklahoma,never_near_open,40067,Jefferson County
+Oklahoma,never_near_open,40069,Johnston County
+Oklahoma,never_near_open,40075,Kiowa County
+Oklahoma,never_near_open,40081,Lincoln County
+Oklahoma,never_near_open,40085,Love County
+Oklahoma,never_near_open,40095,Marshall County
+Oklahoma,never_near_open,40087,McClain County
+Oklahoma,never_near_open,40099,Murray County
+Oklahoma,never_near_open,40107,Okfuskee County
+Oklahoma,never_near_open,40109,Oklahoma County
+Oklahoma,never_near_open,40123,Pontotoc County
+Oklahoma,never_near_open,40125,Pottawatomie County
+Oklahoma,never_near_open,40129,Roger Mills County
+Oklahoma,never_near_open,40133,Seminole County
+Oklahoma,never_near_open,40137,Stephens County
+Oklahoma,never_near_open,40141,Tillman County
+Oklahoma,never_near_open,40149,Washita County
+South Carolina,always_near_open,45001,Abbeville County
+South Carolina,always_near_open,45007,Anderson County
+South Carolina,always_near_open,45017,Calhoun County
+South Carolina,always_near_open,45021,Cherokee County
+South Carolina,always_near_open,45023,Chester County
+South Carolina,always_near_open,45025,Chesterfield County
+South Carolina,always_near_open,45027,Clarendon County
+South Carolina,always_near_open,45031,Darlington County
+South Carolina,always_near_open,45033,Dillon County
+South Carolina,always_near_open,45039,Fairfield County
+South Carolina,always_near_open,45041,Florence County
+South Carolina,always_near_open,45043,Georgetown County
+South Carolina,always_near_open,45045,Greenville County
+South Carolina,always_near_open,45047,Greenwood County
+South Carolina,always_near_open,45051,Horry County
+South Carolina,always_near_open,45055,Kershaw County
+South Carolina,always_near_open,45057,Lancaster County
+South Carolina,always_near_open,45059,Laurens County
+South Carolina,always_near_open,45061,Lee County
+South Carolina,always_near_open,45063,Lexington County
+South Carolina,always_near_open,45067,Marion County
+South Carolina,always_near_open,45069,Marlboro County
+South Carolina,always_near_open,45065,McCormick County
+South Carolina,always_near_open,45071,Newberry County
+South Carolina,always_near_open,45073,Oconee County
+South Carolina,always_near_open,45077,Pickens County
+South Carolina,always_near_open,45079,Richland County
+South Carolina,always_near_open,45081,Saluda County
+South Carolina,always_near_open,45083,Spartanburg County
+South Carolina,always_near_open,45085,Sumter County
+South Carolina,always_near_open,45087,Union County
+South Carolina,always_near_open,45089,Williamsburg County
+South Carolina,always_near_open,45091,York County
+South Carolina,never_near_open,45003,Aiken County
+South Carolina,never_near_open,45005,Allendale County
+South Carolina,never_near_open,45009,Bamberg County
+South Carolina,never_near_open,45011,Barnwell County
+South Carolina,never_near_open,45013,Beaufort County
+South Carolina,never_near_open,45015,Berkeley County
+South Carolina,never_near_open,45019,Charleston County
+South Carolina,never_near_open,45029,Colleton County
+South Carolina,never_near_open,45035,Dorchester County
+South Carolina,never_near_open,45037,Edgefield County
+South Carolina,never_near_open,45049,Hampton County
+South Carolina,never_near_open,45053,Jasper County
+South Carolina,never_near_open,45075,Orangeburg County
+South Dakota,always_near_open,46003,Aurora County
+South Dakota,always_near_open,46005,Beadle County
+South Dakota,always_near_open,46007,Bennett County
+South Dakota,always_near_open,46009,Bon Homme County
+South Dakota,always_near_open,46011,Brookings County
+South Dakota,always_near_open,46013,Brown County
+South Dakota,always_near_open,46015,Brule County
+South Dakota,always_near_open,46017,Buffalo County
+South Dakota,always_near_open,46019,Butte County
+South Dakota,always_near_open,46023,Charles Mix County
+South Dakota,always_near_open,46025,Clark County
+South Dakota,always_near_open,46027,Clay County
+South Dakota,always_near_open,46029,Codington County
+South Dakota,always_near_open,46033,Custer County
+South Dakota,always_near_open,46035,Davison County
+South Dakota,always_near_open,46037,Day County
+South Dakota,always_near_open,46039,Deuel County
+South Dakota,always_near_open,46043,Douglas County
+South Dakota,always_near_open,46047,Fall River County
+South Dakota,always_near_open,46051,Grant County
+South Dakota,always_near_open,46053,Gregory County
+South Dakota,always_near_open,46057,Hamlin County
+South Dakota,always_near_open,46061,Hanson County
+South Dakota,always_near_open,46063,Harding County
+South Dakota,always_near_open,46067,Hutchinson County
+South Dakota,always_near_open,46071,Jackson County
+South Dakota,always_near_open,46073,Jerauld County
+South Dakota,always_near_open,46075,Jones County
+South Dakota,always_near_open,46077,Kingsbury County
+South Dakota,always_near_open,46079,Lake County
+South Dakota,always_near_open,46081,Lawrence County
+South Dakota,always_near_open,46083,Lincoln County
+South Dakota,always_near_open,46085,Lyman County
+South Dakota,always_near_open,46091,Marshall County
+South Dakota,always_near_open,46087,McCook County
+South Dakota,always_near_open,46093,Meade County
+South Dakota,always_near_open,46095,Mellette County
+South Dakota,always_near_open,46097,Miner County
+South Dakota,always_near_open,46099,Minnehaha County
+South Dakota,always_near_open,46101,Moody County
+South Dakota,always_near_open,46102,Oglala Lakota County
+South Dakota,always_near_open,46103,Pennington County
+South Dakota,always_near_open,46105,Perkins County
+South Dakota,always_near_open,46109,Roberts County
+South Dakota,always_near_open,46111,Sanborn County
+South Dakota,always_near_open,46121,Todd County
+South Dakota,always_near_open,46123,Tripp County
+South Dakota,always_near_open,46125,Turner County
+South Dakota,always_near_open,46127,Union County
+South Dakota,always_near_open,46135,Yankton County
+South Dakota,lost_access,46021,Campbell County
+South Dakota,lost_access,46031,Corson County
+South Dakota,lost_access,46041,Dewey County
+South Dakota,lost_access,46045,Edmunds County
+South Dakota,lost_access,46049,Faulk County
+South Dakota,lost_access,46089,McPherson County
+South Dakota,lost_access,46107,Potter County
+South Dakota,lost_access,46115,Spink County
+South Dakota,lost_access,46129,Walworth County
+South Dakota,lost_access,46137,Ziebach County
+South Dakota,never_near_open,46055,Haakon County
+South Dakota,never_near_open,46059,Hand County
+South Dakota,never_near_open,46065,Hughes County
+South Dakota,never_near_open,46069,Hyde County
+South Dakota,never_near_open,46117,Stanley County
+South Dakota,never_near_open,46119,Sully County
+Tennessee,always_near_open,47001,Anderson County
+Tennessee,always_near_open,47005,Benton County
+Tennessee,always_near_open,47007,Bledsoe County
+Tennessee,always_near_open,47009,Blount County
+Tennessee,always_near_open,47011,Bradley County
+Tennessee,always_near_open,47013,Campbell County
+Tennessee,always_near_open,47017,Carroll County
+Tennessee,always_near_open,47019,Carter County
+Tennessee,always_near_open,47025,Claiborne County
+Tennessee,always_near_open,47029,Cocke County
+Tennessee,always_near_open,47033,Crockett County
+Tennessee,always_near_open,47035,Cumberland County
+Tennessee,always_near_open,47045,Dyer County
+Tennessee,always_near_open,47049,Fentress County
+Tennessee,always_near_open,47053,Gibson County
+Tennessee,always_near_open,47057,Grainger County
+Tennessee,always_near_open,47059,Greene County
+Tennessee,always_near_open,47061,Grundy County
+Tennessee,always_near_open,47063,Hamblen County
+Tennessee,always_near_open,47065,Hamilton County
+Tennessee,always_near_open,47067,Hancock County
+Tennessee,always_near_open,47073,Hawkins County
+Tennessee,always_near_open,47079,Henry County
+Tennessee,always_near_open,47083,Houston County
+Tennessee,always_near_open,47085,Humphreys County
+Tennessee,always_near_open,47089,Jefferson County
+Tennessee,always_near_open,47091,Johnson County
+Tennessee,always_near_open,47093,Knox County
+Tennessee,always_near_open,47095,Lake County
+Tennessee,always_near_open,47097,Lauderdale County
+Tennessee,always_near_open,47105,Loudon County
+Tennessee,always_near_open,47115,Marion County
+Tennessee,always_near_open,47107,McMinn County
+Tennessee,always_near_open,47121,Meigs County
+Tennessee,always_near_open,47123,Monroe County
+Tennessee,always_near_open,47125,Montgomery County
+Tennessee,always_near_open,47129,Morgan County
+Tennessee,always_near_open,47131,Obion County
+Tennessee,always_near_open,47139,Polk County
+Tennessee,always_near_open,47143,Rhea County
+Tennessee,always_near_open,47145,Roane County
+Tennessee,always_near_open,47151,Scott County
+Tennessee,always_near_open,47153,Sequatchie County
+Tennessee,always_near_open,47155,Sevier County
+Tennessee,always_near_open,47161,Stewart County
+Tennessee,always_near_open,47163,Sullivan County
+Tennessee,always_near_open,47171,Unicoi County
+Tennessee,always_near_open,47173,Union County
+Tennessee,always_near_open,47175,Van Buren County
+Tennessee,always_near_open,47179,Washington County
+Tennessee,always_near_open,47183,Weakley County
+Tennessee,always_near_open,47185,White County
+Tennessee,never_near_open,47003,Bedford County
+Tennessee,never_near_open,47015,Cannon County
+Tennessee,never_near_open,47021,Cheatham County
+Tennessee,never_near_open,47023,Chester County
+Tennessee,never_near_open,47027,Clay County
+Tennessee,never_near_open,47031,Coffee County
+Tennessee,never_near_open,47037,Davidson County
+Tennessee,never_near_open,47041,DeKalb County
+Tennessee,never_near_open,47039,Decatur County
+Tennessee,never_near_open,47043,Dickson County
+Tennessee,never_near_open,47047,Fayette County
+Tennessee,never_near_open,47051,Franklin County
+Tennessee,never_near_open,47055,Giles County
+Tennessee,never_near_open,47069,Hardeman County
+Tennessee,never_near_open,47071,Hardin County
+Tennessee,never_near_open,47075,Haywood County
+Tennessee,never_near_open,47077,Henderson County
+Tennessee,never_near_open,47081,Hickman County
+Tennessee,never_near_open,47087,Jackson County
+Tennessee,never_near_open,47099,Lawrence County
+Tennessee,never_near_open,47101,Lewis County
+Tennessee,never_near_open,47103,Lincoln County
+Tennessee,never_near_open,47111,Macon County
+Tennessee,never_near_open,47113,Madison County
+Tennessee,never_near_open,47117,Marshall County
+Tennessee,never_near_open,47119,Maury County
+Tennessee,never_near_open,47109,McNairy County
+Tennessee,never_near_open,47127,Moore County
+Tennessee,never_near_open,47133,Overton County
+Tennessee,never_near_open,47135,Perry County
+Tennessee,never_near_open,47137,Pickett County
+Tennessee,never_near_open,47141,Putnam County
+Tennessee,never_near_open,47147,Robertson County
+Tennessee,never_near_open,47149,Rutherford County
+Tennessee,never_near_open,47157,Shelby County
+Tennessee,never_near_open,47159,Smith County
+Tennessee,never_near_open,47165,Sumner County
+Tennessee,never_near_open,47167,Tipton County
+Tennessee,never_near_open,47169,Trousdale County
+Tennessee,never_near_open,47177,Warren County
+Tennessee,never_near_open,47181,Wayne County
+Tennessee,never_near_open,47187,Williamson County
+Tennessee,never_near_open,47189,Wilson County
+Texas,always_near_open,48003,Andrews County
+Texas,always_near_open,48017,Bailey County
+Texas,always_near_open,48069,Castro County
+Texas,always_near_open,48079,Cochran County
+Texas,always_near_open,48109,Culberson County
+Texas,always_near_open,48111,Dallam County
+Texas,always_near_open,48115,Dawson County
+Texas,always_near_open,48117,Deaf Smith County
+Texas,always_near_open,48135,Ector County
+Texas,always_near_open,48141,El Paso County
+Texas,always_near_open,48165,Gaines County
+Texas,always_near_open,48189,Hale County
+Texas,always_near_open,48195,Hansford County
+Texas,always_near_open,48205,Hartley County
+Texas,always_near_open,48211,Hemphill County
+Texas,always_near_open,48219,Hockley County
+Texas,always_near_open,48229,Hudspeth County
+Texas,always_near_open,48233,Hutchinson County
+Texas,always_near_open,48279,Lamb County
+Texas,always_near_open,48295,Lipscomb County
+Texas,always_near_open,48301,Loving County
+Texas,always_near_open,48303,Lubbock County
+Texas,always_near_open,48305,Lynn County
+Texas,always_near_open,48317,Martin County
+Texas,always_near_open,48341,Moore County
+Texas,always_near_open,48357,Ochiltree County
+Texas,always_near_open,48359,Oldham County
+Texas,always_near_open,48369,Parmer County
+Texas,always_near_open,48375,Potter County
+Texas,always_near_open,48381,Randall County
+Texas,always_near_open,48389,Reeves County
+Texas,always_near_open,48393,Roberts County
+Texas,always_near_open,48421,Sherman County
+Texas,always_near_open,48437,Swisher County
+Texas,always_near_open,48445,Terry County
+Texas,always_near_open,48475,Ward County
+Texas,always_near_open,48495,Winkler County
+Texas,always_near_open,48501,Yoakum County
+Texas,lost_access,48005,Angelina County
+Texas,lost_access,48009,Archer County
+Texas,lost_access,48011,Armstrong County
+Texas,lost_access,48023,Baylor County
+Texas,lost_access,48037,Bowie County
+Texas,lost_access,48045,Briscoe County
+Texas,lost_access,48063,Camp County
+Texas,lost_access,48065,Carson County
+Texas,lost_access,48067,Cass County
+Texas,lost_access,48071,Chambers County
+Texas,lost_access,48073,Cherokee County
+Texas,lost_access,48075,Childress County
+Texas,lost_access,48077,Clay County
+Texas,lost_access,48085,Collin County
+Texas,lost_access,48087,Collingsworth County
+Texas,lost_access,48097,Cooke County
+Texas,lost_access,48101,Cottle County
+Texas,lost_access,48113,Dallas County
+Texas,lost_access,48119,Delta County
+Texas,lost_access,48121,Denton County
+Texas,lost_access,48125,Dickens County
+Texas,lost_access,48129,Donley County
+Texas,lost_access,48147,Fannin County
+Texas,lost_access,48153,Floyd County
+Texas,lost_access,48155,Foard County
+Texas,lost_access,48159,Franklin County
+Texas,lost_access,48179,Gray County
+Texas,lost_access,48181,Grayson County
+Texas,lost_access,48183,Gregg County
+Texas,lost_access,48191,Hall County
+Texas,lost_access,48197,Hardeman County
+Texas,lost_access,48199,Hardin County
+Texas,lost_access,48203,Harrison County
+Texas,lost_access,48207,Haskell County
+Texas,lost_access,48223,Hopkins County
+Texas,lost_access,48231,Hunt County
+Texas,lost_access,48237,Jack County
+Texas,lost_access,48241,Jasper County
+Texas,lost_access,48245,Jefferson County
+Texas,lost_access,48257,Kaufman County
+Texas,lost_access,48269,King County
+Texas,lost_access,48275,Knox County
+Texas,lost_access,48277,Lamar County
+Texas,lost_access,48291,Liberty County
+Texas,lost_access,48315,Marion County
+Texas,lost_access,48337,Montague County
+Texas,lost_access,48343,Morris County
+Texas,lost_access,48345,Motley County
+Texas,lost_access,48347,Nacogdoches County
+Texas,lost_access,48351,Newton County
+Texas,lost_access,48361,Orange County
+Texas,lost_access,48363,Palo Pinto County
+Texas,lost_access,48365,Panola County
+Texas,lost_access,48367,Parker County
+Texas,lost_access,48373,Polk County
+Texas,lost_access,48379,Rains County
+Texas,lost_access,48387,Red River County
+Texas,lost_access,48397,Rockwall County
+Texas,lost_access,48401,Rusk County
+Texas,lost_access,48403,Sabine County
+Texas,lost_access,48405,San Augustine County
+Texas,lost_access,48419,Shelby County
+Texas,lost_access,48423,Smith County
+Texas,lost_access,48439,Tarrant County
+Texas,lost_access,48447,Throckmorton County
+Texas,lost_access,48449,Titus County
+Texas,lost_access,48455,Trinity County
+Texas,lost_access,48457,Tyler County
+Texas,lost_access,48459,Upshur County
+Texas,lost_access,48483,Wheeler County
+Texas,lost_access,48485,Wichita County
+Texas,lost_access,48487,Wilbarger County
+Texas,lost_access,48497,Wise County
+Texas,lost_access,48499,Wood County
+Texas,lost_access,48503,Young County
+Texas,never_near_open,48001,Anderson County
+Texas,never_near_open,48007,Aransas County
+Texas,never_near_open,48013,Atascosa County
+Texas,never_near_open,48015,Austin County
+Texas,never_near_open,48019,Bandera County
+Texas,never_near_open,48021,Bastrop County
+Texas,never_near_open,48025,Bee County
+Texas,never_near_open,48027,Bell County
+Texas,never_near_open,48029,Bexar County
+Texas,never_near_open,48031,Blanco County
+Texas,never_near_open,48033,Borden County
+Texas,never_near_open,48035,Bosque County
+Texas,never_near_open,48039,Brazoria County
+Texas,never_near_open,48041,Brazos County
+Texas,never_near_open,48043,Brewster County
+Texas,never_near_open,48047,Brooks County
+Texas,never_near_open,48049,Brown County
+Texas,never_near_open,48051,Burleson County
+Texas,never_near_open,48053,Burnet County
+Texas,never_near_open,48055,Caldwell County
+Texas,never_near_open,48057,Calhoun County
+Texas,never_near_open,48059,Callahan County
+Texas,never_near_open,48061,Cameron County
+Texas,never_near_open,48081,Coke County
+Texas,never_near_open,48083,Coleman County
+Texas,never_near_open,48089,Colorado County
+Texas,never_near_open,48091,Comal County
+Texas,never_near_open,48093,Comanche County
+Texas,never_near_open,48095,Concho County
+Texas,never_near_open,48099,Coryell County
+Texas,never_near_open,48103,Crane County
+Texas,never_near_open,48105,Crockett County
+Texas,never_near_open,48107,Crosby County
+Texas,never_near_open,48123,DeWitt County
+Texas,never_near_open,48127,Dimmit County
+Texas,never_near_open,48131,Duval County
+Texas,never_near_open,48133,Eastland County
+Texas,never_near_open,48137,Edwards County
+Texas,never_near_open,48139,Ellis County
+Texas,never_near_open,48143,Erath County
+Texas,never_near_open,48145,Falls County
+Texas,never_near_open,48149,Fayette County
+Texas,never_near_open,48151,Fisher County
+Texas,never_near_open,48157,Fort Bend County
+Texas,never_near_open,48161,Freestone County
+Texas,never_near_open,48163,Frio County
+Texas,never_near_open,48167,Galveston County
+Texas,never_near_open,48169,Garza County
+Texas,never_near_open,48171,Gillespie County
+Texas,never_near_open,48173,Glasscock County
+Texas,never_near_open,48175,Goliad County
+Texas,never_near_open,48177,Gonzales County
+Texas,never_near_open,48185,Grimes County
+Texas,never_near_open,48187,Guadalupe County
+Texas,never_near_open,48193,Hamilton County
+Texas,never_near_open,48201,Harris County
+Texas,never_near_open,48209,Hays County
+Texas,never_near_open,48213,Henderson County
+Texas,never_near_open,48215,Hidalgo County
+Texas,never_near_open,48217,Hill County
+Texas,never_near_open,48221,Hood County
+Texas,never_near_open,48225,Houston County
+Texas,never_near_open,48227,Howard County
+Texas,never_near_open,48235,Irion County
+Texas,never_near_open,48239,Jackson County
+Texas,never_near_open,48243,Jeff Davis County
+Texas,never_near_open,48247,Jim Hogg County
+Texas,never_near_open,48249,Jim Wells County
+Texas,never_near_open,48251,Johnson County
+Texas,never_near_open,48253,Jones County
+Texas,never_near_open,48255,Karnes County
+Texas,never_near_open,48259,Kendall County
+Texas,never_near_open,48261,Kenedy County
+Texas,never_near_open,48263,Kent County
+Texas,never_near_open,48265,Kerr County
+Texas,never_near_open,48267,Kimble County
+Texas,never_near_open,48271,Kinney County
+Texas,never_near_open,48273,Kleberg County
+Texas,never_near_open,48283,La Salle County
+Texas,never_near_open,48281,Lampasas County
+Texas,never_near_open,48285,Lavaca County
+Texas,never_near_open,48287,Lee County
+Texas,never_near_open,48289,Leon County
+Texas,never_near_open,48293,Limestone County
+Texas,never_near_open,48297,Live Oak County
+Texas,never_near_open,48299,Llano County
+Texas,never_near_open,48313,Madison County
+Texas,never_near_open,48319,Mason County
+Texas,never_near_open,48321,Matagorda County
+Texas,never_near_open,48323,Maverick County
+Texas,never_near_open,48307,McCulloch County
+Texas,never_near_open,48309,McLennan County
+Texas,never_near_open,48311,McMullen County
+Texas,never_near_open,48325,Medina County
+Texas,never_near_open,48327,Menard County
+Texas,never_near_open,48329,Midland County
+Texas,never_near_open,48331,Milam County
+Texas,never_near_open,48333,Mills County
+Texas,never_near_open,48335,Mitchell County
+Texas,never_near_open,48339,Montgomery County
+Texas,never_near_open,48349,Navarro County
+Texas,never_near_open,48353,Nolan County
+Texas,never_near_open,48355,Nueces County
+Texas,never_near_open,48371,Pecos County
+Texas,never_near_open,48377,Presidio County
+Texas,never_near_open,48383,Reagan County
+Texas,never_near_open,48385,Real County
+Texas,never_near_open,48391,Refugio County
+Texas,never_near_open,48395,Robertson County
+Texas,never_near_open,48399,Runnels County
+Texas,never_near_open,48407,San Jacinto County
+Texas,never_near_open,48409,San Patricio County
+Texas,never_near_open,48411,San Saba County
+Texas,never_near_open,48413,Schleicher County
+Texas,never_near_open,48415,Scurry County
+Texas,never_near_open,48417,Shackelford County
+Texas,never_near_open,48425,Somervell County
+Texas,never_near_open,48427,Starr County
+Texas,never_near_open,48429,Stephens County
+Texas,never_near_open,48431,Sterling County
+Texas,never_near_open,48433,Stonewall County
+Texas,never_near_open,48435,Sutton County
+Texas,never_near_open,48441,Taylor County
+Texas,never_near_open,48443,Terrell County
+Texas,never_near_open,48451,Tom Green County
+Texas,never_near_open,48453,Travis County
+Texas,never_near_open,48461,Upton County
+Texas,never_near_open,48463,Uvalde County
+Texas,never_near_open,48465,Val Verde County
+Texas,never_near_open,48467,Van Zandt County
+Texas,never_near_open,48469,Victoria County
+Texas,never_near_open,48471,Walker County
+Texas,never_near_open,48473,Waller County
+Texas,never_near_open,48477,Washington County
+Texas,never_near_open,48479,Webb County
+Texas,never_near_open,48481,Wharton County
+Texas,never_near_open,48489,Willacy County
+Texas,never_near_open,48491,Williamson County
+Texas,never_near_open,48493,Wilson County
+Texas,never_near_open,48505,Zapata County
+Texas,never_near_open,48507,Zavala County
+West Virginia,always_near_open,54001,Barbour County
+West Virginia,always_near_open,54003,Berkeley County
+West Virginia,always_near_open,54005,Boone County
+West Virginia,always_near_open,54007,Braxton County
+West Virginia,always_near_open,54009,Brooke County
+West Virginia,always_near_open,54011,Cabell County
+West Virginia,always_near_open,54013,Calhoun County
+West Virginia,always_near_open,54015,Clay County
+West Virginia,always_near_open,54017,Doddridge County
+West Virginia,always_near_open,54019,Fayette County
+West Virginia,always_near_open,54021,Gilmer County
+West Virginia,always_near_open,54023,Grant County
+West Virginia,always_near_open,54025,Greenbrier County
+West Virginia,always_near_open,54027,Hampshire County
+West Virginia,always_near_open,54029,Hancock County
+West Virginia,always_near_open,54031,Hardy County
+West Virginia,always_near_open,54033,Harrison County
+West Virginia,always_near_open,54035,Jackson County
+West Virginia,always_near_open,54037,Jefferson County
+West Virginia,always_near_open,54039,Kanawha County
+West Virginia,always_near_open,54041,Lewis County
+West Virginia,always_near_open,54043,Lincoln County
+West Virginia,always_near_open,54045,Logan County
+West Virginia,always_near_open,54049,Marion County
+West Virginia,always_near_open,54051,Marshall County
+West Virginia,always_near_open,54053,Mason County
+West Virginia,always_near_open,54047,McDowell County
+West Virginia,always_near_open,54055,Mercer County
+West Virginia,always_near_open,54057,Mineral County
+West Virginia,always_near_open,54059,Mingo County
+West Virginia,always_near_open,54061,Monongalia County
+West Virginia,always_near_open,54063,Monroe County
+West Virginia,always_near_open,54065,Morgan County
+West Virginia,always_near_open,54067,Nicholas County
+West Virginia,always_near_open,54069,Ohio County
+West Virginia,always_near_open,54071,Pendleton County
+West Virginia,always_near_open,54073,Pleasants County
+West Virginia,always_near_open,54075,Pocahontas County
+West Virginia,always_near_open,54077,Preston County
+West Virginia,always_near_open,54079,Putnam County
+West Virginia,always_near_open,54081,Raleigh County
+West Virginia,always_near_open,54083,Randolph County
+West Virginia,always_near_open,54085,Ritchie County
+West Virginia,always_near_open,54087,Roane County
+West Virginia,always_near_open,54089,Summers County
+West Virginia,always_near_open,54091,Taylor County
+West Virginia,always_near_open,54093,Tucker County
+West Virginia,always_near_open,54095,Tyler County
+West Virginia,always_near_open,54097,Upshur County
+West Virginia,always_near_open,54099,Wayne County
+West Virginia,always_near_open,54101,Webster County
+West Virginia,always_near_open,54103,Wetzel County
+West Virginia,always_near_open,54105,Wirt County
+West Virginia,always_near_open,54107,Wood County
+West Virginia,always_near_open,54109,Wyoming County
+Wisconsin,always_near_open,55001,Adams County
+Wisconsin,always_near_open,55003,Ashland County
+Wisconsin,always_near_open,55005,Barron County
+Wisconsin,always_near_open,55007,Bayfield County
+Wisconsin,always_near_open,55009,Brown County
+Wisconsin,always_near_open,55011,Buffalo County
+Wisconsin,always_near_open,55013,Burnett County
+Wisconsin,always_near_open,55015,Calumet County
+Wisconsin,always_near_open,55017,Chippewa County
+Wisconsin,always_near_open,55019,Clark County
+Wisconsin,always_near_open,55021,Columbia County
+Wisconsin,always_near_open,55023,Crawford County
+Wisconsin,always_near_open,55025,Dane County
+Wisconsin,always_near_open,55027,Dodge County
+Wisconsin,always_near_open,55029,Door County
+Wisconsin,always_near_open,55031,Douglas County
+Wisconsin,always_near_open,55033,Dunn County
+Wisconsin,always_near_open,55035,Eau Claire County
+Wisconsin,always_near_open,55037,Florence County
+Wisconsin,always_near_open,55039,Fond du Lac County
+Wisconsin,always_near_open,55041,Forest County
+Wisconsin,always_near_open,55043,Grant County
+Wisconsin,always_near_open,55045,Green County
+Wisconsin,always_near_open,55049,Iowa County
+Wisconsin,always_near_open,55051,Iron County
+Wisconsin,always_near_open,55053,Jackson County
+Wisconsin,always_near_open,55055,Jefferson County
+Wisconsin,always_near_open,55057,Juneau County
+Wisconsin,always_near_open,55059,Kenosha County
+Wisconsin,always_near_open,55061,Kewaunee County
+Wisconsin,always_near_open,55063,La Crosse County
+Wisconsin,always_near_open,55065,Lafayette County
+Wisconsin,always_near_open,55067,Langlade County
+Wisconsin,always_near_open,55069,Lincoln County
+Wisconsin,always_near_open,55071,Manitowoc County
+Wisconsin,always_near_open,55075,Marinette County
+Wisconsin,always_near_open,55078,Menominee County
+Wisconsin,always_near_open,55079,Milwaukee County
+Wisconsin,always_near_open,55081,Monroe County
+Wisconsin,always_near_open,55083,Oconto County
+Wisconsin,always_near_open,55085,Oneida County
+Wisconsin,always_near_open,55087,Outagamie County
+Wisconsin,always_near_open,55089,Ozaukee County
+Wisconsin,always_near_open,55091,Pepin County
+Wisconsin,always_near_open,55093,Pierce County
+Wisconsin,always_near_open,55095,Polk County
+Wisconsin,always_near_open,55099,Price County
+Wisconsin,always_near_open,55101,Racine County
+Wisconsin,always_near_open,55103,Richland County
+Wisconsin,always_near_open,55105,Rock County
+Wisconsin,always_near_open,55107,Rusk County
+Wisconsin,always_near_open,55111,Sauk County
+Wisconsin,always_near_open,55113,Sawyer County
+Wisconsin,always_near_open,55115,Shawano County
+Wisconsin,always_near_open,55117,Sheboygan County
+Wisconsin,always_near_open,55109,St. Croix County
+Wisconsin,always_near_open,55119,Taylor County
+Wisconsin,always_near_open,55121,Trempealeau County
+Wisconsin,always_near_open,55123,Vernon County
+Wisconsin,always_near_open,55125,Vilas County
+Wisconsin,always_near_open,55127,Walworth County
+Wisconsin,always_near_open,55129,Washburn County
+Wisconsin,always_near_open,55131,Washington County
+Wisconsin,always_near_open,55133,Waukesha County
+Wisconsin,always_near_open,55141,Wood County
+Wisconsin,never_near_open,55047,Green Lake County
+Wisconsin,never_near_open,55073,Marathon County
+Wisconsin,never_near_open,55077,Marquette County
+Wisconsin,never_near_open,55097,Portage County
+Wisconsin,never_near_open,55135,Waupaca County
+Wisconsin,never_near_open,55137,Waushara County
+Wisconsin,never_near_open,55139,Winnebago County
